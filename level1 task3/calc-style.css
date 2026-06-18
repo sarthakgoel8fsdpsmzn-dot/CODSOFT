@@ -1,0 +1,108 @@
+/* --- Document Foundations & Framework Resets --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- Container Frame (Matching Screenshot 2) --- */
+.calculator-body {
+    background-color: #2196f3; /* Bright iconic blue shell */
+    width: 360px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Screen Component --- */
+.display-container {
+    background-color: #f5f5f5; /* Light grey display box from image */
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+#calc-screen {
+    width: 100%;
+    border: none;
+    background: transparent;
+    text-align: right;
+    font-size: 2.2rem;
+    color: #111111;
+    outline: none;
+    font-weight: 600;
+}
+
+/* --- CSS Grid Engine Architecture --- */
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 horizontal columns */
+    gap: 14px;
+}
+
+/* --- Button Mechanics styling --- */
+.btn {
+    border: none;
+    outline: none;
+    padding: 18px 0;
+    font-size: 1.4rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.1s, background-color 0.2s;
+}
+
+/* Standard click down visual state feedback */
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* Digit Numbers - Match dark blue shades from image */
+.btn-num {
+    background-color: #1565c0; 
+    color: #ffffff;
+}
+
+.btn-num:hover {
+    background-color: #0d47a1;
+}
+
+/* Action Operator Buttons (+, -, *, /) */
+.btn-operator {
+    background-color: #1e88e5;
+    color: #ffffff;
+}
+
+.btn-operator:hover {
+    background-color: #1565c0;
+}
+
+/* Clear & Delete utility keys */
+.btn-control {
+    background-color: #64b5f6;
+    color: #ffffff;
+}
+
+.btn-control:hover {
+    background-color: #42a5f5;
+}
+
+/* Equals Button Accent styling */
+.btn-evaluate {
+    background-color: #0d47a1;
+    color: #ffffff;
+}
+
+.btn-evaluate:hover {
+    background-color: #0a3a85;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Grid Calculator</title>
+    <!-- Link to professional layout stylesheet -->
+    <link rel="stylesheet" href="calc-style.css">
+</head>
+<body>
+
+    <!-- Main Wrapper to Center the App -->
+    <div class="calculator-wrapper">
+        <div class="calculator-body">
+            
+            <!-- Output Display Screen -->
+            <div class="display-container">
+                <input type="text" id="calc-screen" placeholder="0" readonly>
+            </div>
+
+            <!-- CSS Grid Button Layout Matching the Demo Image -->
+            <div class="buttons-grid">
+                <!-- Row 1: Clear and Basic Controls -->
+                <button class="btn btn-control" onclick="clearScreen()">C</button>
+                <button class="btn btn-control" onclick="deleteLast()">DEL</button>
+                <button class="btn btn-operator" onclick="appendOperator('%')">%</button>
+                <button class="btn btn-operator" onclick="appendOperator('/')">/</button>
+
+                <!-- Row 2: Digits & Operations -->
+                <button class="btn btn-num" onclick="appendNumber('7')">7</button>
+                <button class="btn btn-num" onclick="appendNumber('8')">8</button>
+                <button class="btn btn-num" onclick="appendNumber('9')">9</button>
+                <button class="btn btn-operator" onclick="appendOperator('+')">+</button>
+
+                <!-- Row 3: Digits & Operations -->
+                <button class="btn btn-num" onclick="appendNumber('4')">4</button>
+                <button class="btn btn-num" onclick="appendNumber('5')">5</button>
+                <button class="btn btn-num" onclick="appendNumber('6')">6</button>
+                <button class="btn btn-operator" onclick="appendOperator('-')">-</button>
+
+                <!-- Row 4: Digits & Operations -->
+                <button class="btn btn-num" onclick="appendNumber('1')">1</button>
+                <button class="btn btn-num" onclick="appendNumber('2')">2</button>
+                <button class="btn btn-num" onclick="appendNumber('3')">3</button>
+                <button class="btn btn-operator" onclick="appendOperator('*')">*</button>
+
+                <!-- Row 5: Bottom Controls -->
+                <button class="btn btn-num zero-btn" onclick="appendNumber('0')">0</button>
+                <button class="btn btn-num" onclick="appendNumber('.')">.</button>
+                <button class="btn btn-evaluate" onclick="calculateResult()">=</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Injecting dynamic execution script at the bottom -->
+    <script src="calc-script.js"></script>
+</body>
+</html>
